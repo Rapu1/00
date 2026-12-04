@@ -2,6 +2,8 @@
 #EXTINF:-1 ,ISLAMIC TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/tracks-v1a1/mono.m3u8
 https://toffee-obiramtv.emonsa4.workers.dev/islamic-tv.m3u8|Referer=https://obiramtvlive.pages.dev/
+#EXTINF:-1 ,IQRA TV
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://edge01.iptv.digijadoo.net/static/btv_world.png" ,BTV
 https://owrcovcrpy.gpcdn.net/bpk-tv/1725/output/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/tracks-v1a1/mono.m3u8
@@ -75,6 +77,8 @@ https://ay-obiram.emonsa4.workers.dev/desh-tv.m3u8|Referer=https://obiramtvlive.
 https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
 https://cdn.ghuddi.live/BD/ATN_News_New/playlist.m3u8|Referer=https://www.ghuddi.tv/
 https://ay-obiram.emonsa4.workers.dev/atn-news.m3u8|Referer=https://obiramtvlive.pages.dev/
+#EXTINF:-1 , MY TV
+https://bongoflix.eamintalukdar.workers.dev/output/XMpHaEf0ANBhv8w6NWR7.m3u8
 #EXTINF:-1 tvg-logo="https://edge01.iptv.digijadoo.net/static/channel_i.png" ,CHANNEL I 
 https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8
 https://cdn.ghuddi.live/BD/Channel_I_New/playlist.m3u8|Referer=https://www.ghuddi.tv/
@@ -86,8 +90,6 @@ https://toffee-obiramtv.emonsa4.workers.dev/ntv.m3u8|Referer=https://obiramtvliv
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 #EXTINF:-1 , NTV UK
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-#EXTINF:-1 , CHANNEL 52
-https://ay-obiram.emonsa4.workers.dev/channel-52.m3u8|Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://edge01.iptv.digijadoo.net/static/maasranga.png" ,MAASRANGA  
 https://mtv.sunplex.live/MAASRANGA-TV/tracks-v1a1/mono.m3u8
 http://103.229.254.25:7001/play/a05q/index.m3u8
@@ -99,5 +101,3 @@ https://vods2.aynascope.net/gseriesDrama/index.m3u8
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 ,NEWS 21
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:-1 ,NRB TV
-https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
